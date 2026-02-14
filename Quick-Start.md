@@ -35,7 +35,7 @@ Build any sort of trigger, button, or other feature that will activate something
 > - **Start Node Comment**: Use this to show a custom "ghost node" message over the script's Start event.
 > - **Autoplay**: If this is checked, the Script Component will run this script on BeginPlay.
 > - **Suppress** (instances only): If this is checked, the script will ignore all run requests. This is editor-only!
-> - **Allowed Contexts**: Control whether the script is normally editor-only, shipping-only, server-only, test-only, etc.
+> - **Allowed Contexts**: Control where the script is permitted to run (editor, shipping, server, test, and more).
 
 &nbsp;
 
