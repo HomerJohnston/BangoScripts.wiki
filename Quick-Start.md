@@ -66,7 +66,7 @@ You can either select the script component and use the "Level Script" button on 
 
 ## Edit the Level Script
 
-After opening the level script, start scripting! You are now creating normal blueprint graph code (with a few extras). Most importantly, you can copy/paste level actors onto the graph, or drag actors from the level outliner onto the graph.
+After opening the level script, start scripting! You are now creating normal blueprint graph code, with a few extras. Most importantly, you can copy/paste level actors onto the graph, or drag actors from the level outliner onto the graph.
 
 &nbsp;
 
@@ -77,3 +77,5 @@ After opening the level script, start scripting! You are now creating normal blu
 ## Play!
 
 https://github.com/user-attachments/assets/774e5728-6089-45ba-bbc7-4b818fb4fadd
+
+Back to [Home](https://github.com/HomerJohnston/BangoScripts)
