@@ -1,7 +1,7 @@
 > [!WARNING]
 > As Bango is currently considered experimental, please review the [issues](https://github.com/HomerJohnston/BangoScripts/issues) page to see if there are any known issues with basic functionality.
 
----
+&nbsp;
 
 ## How does Bango Scripts work?
 
