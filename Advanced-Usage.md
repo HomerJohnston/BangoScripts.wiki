@@ -32,8 +32,25 @@ By default, Bango will destroy scripts that stop running (by watching for runnin
 - Turn on `Prevent Auto Destroy`
 - Manually run `Finish Script` to allow a script to be garbage collected
 
+> [!CAUTION]
+> Because running scripts are not serialized, you should not rely on this for long-running things that might span across save points. You will not be able to save/load the execution state of a running Bango Script! Despite that, this feature might be useful for e.g. a room puzzle where there was a save game before entering the room, you must solve multiple things before being allowed to progress out of the room, and there will be another save point only after exiting the room.
+
 &nbsp;
 
 <p align="center"><img width="896" height="606" alt="image" src="https://github.com/user-attachments/assets/1ffc76da-77b4-4ad5-a651-898c3af2f112" /></p>
 <p align="center"><i>Setting up a script to persist beyond its own Start Event function</i></p>
 
+
+# Script Billboards
+
+You can customize the level viewport billboards of scripts. This is dynamically async-generated on startup and cached; multiple scripts using the same billboard customization will use the same texture resource.
+
+<p align="center"><img width="580" height="541" alt="image" src="https://github.com/user-attachments/assets/4ebe6c71-392c-48dc-a81c-0590b93d92aa" /></p>
+
+# Preloading Scripts
+
+PLACEHOLDER
+
+# Project/Editor Settings
+
+PLACEHOLDER
