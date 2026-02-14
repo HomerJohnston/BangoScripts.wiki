@@ -5,7 +5,7 @@
 
 ## How does Bango Scripts work?
 
-- ***Bango Scripts* are just a slightly customized blueprint class**. Each *Level Script* is a new blueprint which gets stored in a hidden content folder, `__BangoScripts__`. From a design perspective, this makes it feel like scripts are "embedded" onto actors in a level.
+***Bango Scripts* are just a slightly customized blueprint class**. Each *Level Script* is a new blueprint which gets stored in a hidden content folder, `__BangoScripts__`. From a design perspective, this makes it feel like scripts are "embedded" onto actors in a level.
 
 - **When you create a new level script, Bango automatically creates a new Bango Script Blueprint in the `__BangoScripts__` folder and assigns it to the script component where you created it.**
 
