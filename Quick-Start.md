@@ -1,14 +1,16 @@
 # Overview
 
-In this quick start tutorial, we're going to perform the following steps:
+Because Bango just uses almost* normal blueprints, you'll already be familiar with it as soon as you start to use it. In this quick start tutorial we will:
 
 1) Create a simple configurable, reusable trigger blueprint.
 2) Place your trigger into a level and configure it.
 3) Add a level script to it that prints "Hello World".
 
-This is not a lot of work. Because Bango is blueprints, you'll already be familiar with it as soon as you start to use it.
+Let's dive in.
 
-## 1. Create a Trigger
+&nbsp;
+
+## Create a Trigger Blueprint
 
 Build any sort of trigger, button, or other feature to activate something in your game. To keep this simple, we're going to create a simple actor blueprint with a spherical collider. When a pawn overlaps the collider, we'll activate the trigger.
 
@@ -32,7 +34,7 @@ Build any sort of trigger, button, or other feature to activate something in you
 
 &nbsp;
 
-## 2. Place a Trigger
+## Place a Trigger in a Level
 
 Load up a map, and put your trigger into the level. Configure it (set the size of it, any other settings for your own trigger class, etc.). You should have something that looks like this:
 
@@ -40,8 +42,19 @@ Load up a map, and put your trigger into the level. Configure it (set the size o
 
 <p align="center"><img width="884" height="688" alt="image" src="https://github.com/user-attachments/assets/44ab7135-ae3d-4f1e-a715-d6df6e52d1d2" /></p>
 <p align="center"><i>Simple trigger blueprint, placed into a level</i></p>
+
 &nbsp;
 
-## 3. Add a Level Script
+## Add a Level Script for the Trigger
 
-You can either hover your mouse over the script icon and press the popup button, or select the script component and use the details panel button:
+You can either hover your mouse over the script icon and press the popup button, or select the script component and use the details panel button.
+
+<p align="center"><img width="891" height="577" alt="image" src="https://github.com/user-attachments/assets/7ec0909d-c3ba-4e2b-99a8-db4d23324c72" /></p>
+<p align="center"><i>Left: Details panel showing new Level Script button | Right: Hover-popup in the level editor viewport</i></p>
+
+&nbsp;
+
+<p align="center"><img width="867" height="743" alt="image" src="https://github.com/user-attachments/assets/9ad2ec92-bb18-4987-b91a-7f45fc20d5f4" /></p>
+<p align="center"><i>Details panel after spawning a new script</i></p>
+
+After 
