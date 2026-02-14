@@ -40,8 +40,8 @@ Read this page for important info on other usage, such as:
 - Accessing the object that is running the script
 - Passing variables into scripts
 - Customizing the script billboard
+- Preloading scripts
 - Project/editor settings
-- Pre-loading scripts to avoid async delays
 
 &nbsp;
 
