@@ -57,10 +57,20 @@ You can either select the script component and use the "Level Script" button on 
 &nbsp;
 
 <p align="center"><img width="867" height="743" alt="image" src="https://github.com/user-attachments/assets/9ad2ec92-bb18-4987-b91a-7f45fc20d5f4" /></p>
-<p align="center"><i>Details panel after spawning a new script. Edit button is on the top-left of the preview graph. </i></p>
+<p align="center"><i>Details panel after spawning a new script; Edit button is on the top-left of the preview graph </i></p>
 
 &nbsp;
 
-After opening this, start scripting! You are now creating normal blueprint graph code.
+## Edit the Level Script
 
-<img width="888" height="752" alt="image" src="https://github.com/user-attachments/assets/c497b61d-2283-4145-a809-2c6dbfb62a87" />
+After opening the level script, start scripting! You are now creating normal blueprint graph code (with a few extras). Most importantly, you can copy/paste level actors onto the graph, or drag actors from the level outliner onto the graph.
+
+&nbsp;
+
+<p align="center"><img width="889" height="1275" alt="image" src="https://github.com/user-attachments/assets/6844d027-904c-4bbe-bf3b-c1bc3a3bdba3" /></p><p align="center"><i>New level script, with references to level actors</i></p>
+
+&nbsp;
+
+## Play!
+
+https://github.com/user-attachments/assets/774e5728-6089-45ba-bbc7-4b818fb4fadd
