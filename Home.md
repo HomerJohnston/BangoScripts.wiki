@@ -1,5 +1,3 @@
-Welcome to the BangoScripts wiki!
+### Welcome to the BangoScripts wiki!
 
-Follow the sidebar, or go to these handy links:
-
-https://github.com/HomerJohnston/BangoScripts/wiki/Quick-Start
+### [Quick Start](https://github.com/HomerJohnston/BangoScripts/wiki/Quick-Start)
