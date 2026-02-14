@@ -1,4 +1,4 @@
-# Reusable Scripts (Content Folder Asset Scripts)
+## Reusable Scripts (Content Folder Asset Scripts)
 
 You can create reusable scripts in the content folder as normal assets. These are editable in the exact same way as level scripts. You can place references to level actors in these scripts, but it would normally be discouraged. Normally, in a content script, references to actors should be passed in as variables.
 
@@ -6,7 +6,7 @@ You can create reusable scripts in the content folder as normal assets. These ar
 
 &nbsp;
 
-# Script Input Variables
+## Script Input Variables
 
 Any variables which are set to instance-editable can be set on the script instance (this is somewhat like normal blueprints). This is mostly intended for reusable content asset scripts.
 
@@ -24,7 +24,7 @@ Create some variables in the script and set them as instance-editable, and then 
 
 &nbsp;
 
-# Persistent Scripts
+## Persistent Scripts
 
 By default, Bango will destroy scripts that stop running (by watching for running latent actions such as Delay nodes). If you have a script which needs to stay alive, such as to wait for an external event, you can control this:
 
@@ -40,17 +40,22 @@ By default, Bango will destroy scripts that stop running (by watching for runnin
 <p align="center"><img width="896" height="606" alt="image" src="https://github.com/user-attachments/assets/1ffc76da-77b4-4ad5-a651-898c3af2f112" /></p>
 <p align="center"><i>Setting up a script to persist beyond its own Start Event function</i></p>
 
+&nbsp;
 
-# Script Billboards
+## Script Billboards
 
 You can customize the level viewport billboards of scripts. This is dynamically async-generated on startup and cached; multiple scripts using the same billboard customization will use the same texture resource.
 
 <p align="center"><img width="580" height="541" alt="image" src="https://github.com/user-attachments/assets/4ebe6c71-392c-48dc-a81c-0590b93d92aa" /></p>
 
-# Preloading Scripts
+&nbsp;
+
+## Preloading Scripts
 
 PLACEHOLDER
 
-# Project/Editor Settings
+&nbsp;
+
+## Project/Editor Settings
 
 PLACEHOLDER
