@@ -78,4 +78,4 @@ After opening the level script, start scripting! You are now creating normal blu
 
 https://github.com/user-attachments/assets/774e5728-6089-45ba-bbc7-4b818fb4fadd
 
-Back to [Home](https://github.com/HomerJohnston/BangoScripts)
+Back to [Home](https://github.com/HomerJohnston/BangoScripts/wiki)
