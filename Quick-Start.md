@@ -1,29 +1,33 @@
 # Overview
 
-Because Bango just uses almost* normal blueprints, you'll already be familiar with it as soon as you start to use it. In this quick start tutorial we will:
+Because Bango uses *almost* normal blueprints, you'll already be familiar with it as soon as you start to use it. In this quick start tutorial we will:
 
-1) Create a simple configurable, reusable trigger blueprint.
-2) Place your trigger into a level and configure it.
-3) Add a level script to it that prints "Hello World".
-
-Let's dive in.
+1) Create a simple re-usable trigger blueprint.
+2) Place your trigger into a level.
+3) Add a simple level script to it, and edit it.
+4) Play it!
 
 &nbsp;
 
 ## Create a Trigger Blueprint
 
-Build any sort of trigger, button, or other feature to activate something in your game. We're going to create a very simple actor blueprint with a spherical collider to work as a simple volume trigger. On anything overlapping the actor, we'll run the trigger's script.
+Build any sort of trigger, button, or other feature that will activate something in your game. We're going to create a very simple actor blueprint with a spherical collider to serve as a simple volume trigger. When anything overlaps this trigger actor, we'll run the trigger's script.
 
 - Create a new Actor blueprint.
-- Add a *Sphere Collision Component*. Set up its collision settings appropriately (I am simply setting it to the 'Trigger' channel below).
+- Add a *Sphere Collision Component*. Set its collision settings appropriately (I am simply setting it to the 'Trigger' channel below).
 - Add a *Bango Script Component*.
-- Code the blueprint graph to run the Bango Script Component on overlap begins.
+- Code the trigger's blueprint graph to call the *Bango Script Component's* `Run` function when an overlap begins.
+
+This is a very rudimentary trigger; your game will probably require more complex trigger logic, buttons, etc.
 
 &nbsp;
 
 <p align="center"><img width="896" height="800" alt="image" src="https://github.com/user-attachments/assets/206b8ac5-5d0f-4fd9-9361-ba5a91bfaa56" /></p>
 
 <p align="center"><i>Simple sphere trigger blueprint</i></p>
+
+> [!NOTE]
+> [Bango Triggers](https://github.com/HomerJohnston/BangoTriggers), a separate plugin with configurable level triggers, is in development (unusable at this time).
 
 > [!TIP]
 > The Bango Script Component has some helpful settings on it. 
