@@ -12,7 +12,7 @@ Let's dive in.
 
 ## Create a Trigger Blueprint
 
-Build any sort of trigger, button, or other feature to activate something in your game. To keep this simple, we're going to create a simple actor blueprint with a spherical collider. When a pawn overlaps the collider, we'll activate the trigger.
+Build any sort of trigger, button, or other feature to activate something in your game. We're going to create a very simple actor blueprint with a spherical collider to work as a simple volume trigger. On anything overlapping the actor, we'll run the trigger's script.
 
 - Create a new Actor blueprint.
 - Add a *Sphere Collision Component*. Set up its collision settings appropriately (I am simply setting it to the 'Trigger' channel below).
@@ -34,27 +34,33 @@ Build any sort of trigger, button, or other feature to activate something in you
 
 &nbsp;
 
-## Place a Trigger in a Level
+## Place Trigger in a Level
 
 Load up a map, and put your trigger into the level. Configure it (set the size of it, any other settings for your own trigger class, etc.). You should have something that looks like this:
 
 &nbsp;
 
 <p align="center"><img width="884" height="688" alt="image" src="https://github.com/user-attachments/assets/44ab7135-ae3d-4f1e-a715-d6df6e52d1d2" /></p>
-<p align="center"><i>Simple trigger blueprint, placed into a level</i></p>
+<p align="center"><i>Our simple trigger blueprint, placed into a level</i></p>
 
 &nbsp;
 
-## Add a Level Script for the Trigger
+## Add a Level Script on the Trigger
 
-You can either hover your mouse over the script icon and press the popup button, or select the script component and use the details panel button.
+You can either select the script component and use the "Level Script" button on the details panel, or hover your mouse over the script in the editor viewport and press the "New Script" popup button. After creating a new script, a read-only preview of the script's graph is visible in the details panel. Click on the edit button in the top-left to open and edit the script.
 
-<p align="center"><img width="891" height="577" alt="image" src="https://github.com/user-attachments/assets/7ec0909d-c3ba-4e2b-99a8-db4d23324c72" /></p>
+&nbsp;
+
+<p align="center"><img width="896" height="548" alt="NewScriptCreation" src="https://github.com/user-attachments/assets/22de8ec2-611d-4f29-a7a4-a60c1026428d" /></p>
 <p align="center"><i>Left: Details panel showing new Level Script button | Right: Hover-popup in the level editor viewport</i></p>
 
 &nbsp;
 
 <p align="center"><img width="867" height="743" alt="image" src="https://github.com/user-attachments/assets/9ad2ec92-bb18-4987-b91a-7f45fc20d5f4" /></p>
-<p align="center"><i>Details panel after spawning a new script</i></p>
+<p align="center"><i>Details panel after spawning a new script. Edit button is on the top-left of the preview graph. </i></p>
 
-After 
+&nbsp;
+
+After opening this, start scripting! You are now creating normal blueprint graph code.
+
+<img width="888" height="752" alt="image" src="https://github.com/user-attachments/assets/c497b61d-2283-4145-a809-2c6dbfb62a87" />
