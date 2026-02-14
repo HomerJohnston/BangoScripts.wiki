@@ -1,5 +1,3 @@
-# Overview
-
 Because Bango uses *almost* normal blueprints, you'll already be familiar with it as soon as you start to use it. In this quick start tutorial we will:
 
 1) Create a simple re-usable trigger blueprint.
