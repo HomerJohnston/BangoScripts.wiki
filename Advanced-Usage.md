@@ -1,6 +1,6 @@
 # Reusable Scripts (Content Folder Asset Scripts)
 
-You can create reusable scripts in the content folder as normal assets. These are editable in the exact same way as level scripts. You can place references to level actors in these scripts, but it would normally be discouraged; normally such references should be passed in as variables.
+You can create reusable scripts in the content folder as normal assets. These are editable in the exact same way as level scripts. You can place references to level actors in these scripts, but it would normally be discouraged. Normally, in a content script, references to actors should be passed in as variables.
 
 <p align="center"><img width="1001" height="294" alt="image" src="https://github.com/user-attachments/assets/2fe24b1c-6e4a-4e0f-94ed-4c74436054d9" /></p>
 
@@ -8,7 +8,32 @@ You can create reusable scripts in the content folder as normal assets. These ar
 
 # Script Input Variables
 
-Any script variables which are set to public & exposed can be set on the script instance. This is mostly intended for reusable content scripts, but it can be used for level scripts too.
+Any variables which are set to instance-editable can be set on the script instance (this is somewhat like normal blueprints). This is mostly intended for reusable content asset scripts.
+
+Create some variables in the script and set them as instance-editable, and then assign them on the script in the level:
+
+&nbsp;
+
+<p align="center"><img width="896" height="610" alt="image" src="https://github.com/user-attachments/assets/11fc9227-ff03-4d53-84c6-7628e93dbcf6" /></p>
+<p align="center"><i>Instance-editable variables created on a reusable content script asset</i></p>
+
+&nbsp;
+
+<p align="center"><img width="632" height="648" alt="image" src="https://github.com/user-attachments/assets/3b035f5c-bbd0-4f44-b235-a6f97773f929" /></p>
+<p align="center"><i>Setting input variables on a script component in the level</i></p>
+
+&nbsp;
 
 # Persistent Scripts
+
+By default, Bango will destroy scripts that stop running (by watching for running latent actions such as Delay nodes). If you have a script which needs to stay alive, such as to wait for an external event, you can control this:
+
+- Edit the script's class settings
+- Turn on `Prevent Auto Destroy`
+- Manually run `Finish Script` to allow a script to be garbage collected
+
+&nbsp;
+
+<p align="center"><img width="896" height="606" alt="image" src="https://github.com/user-attachments/assets/1ffc76da-77b4-4ad5-a651-898c3af2f112" /></p>
+<p align="center"><i>Setting up a script to persist beyond its own Start Event function</i></p>
 
