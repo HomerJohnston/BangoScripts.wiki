@@ -31,10 +31,11 @@ This is a very rudimentary trigger; your game will probably require more complex
 
 > [!TIP]
 > The Bango Script Component has some helpful settings on it. 
-> - Billboard: Use these settings to hide, move, or customize the level editor billboard for this script component.
-> - Start node comment: Use this to show a custom "ghost node" message over the script's Start event.
-> - Autoplay: If this is checked, the Script Component will run this script on BeginPlay.
-> - Prevent Running (on instances only): If this is checked, the script will ignore all run requests.
+> - **Billboard**: Use these settings to hide, move, or customize the level editor billboard for this script component.
+> - **Start Node Comment**: Use this to show a custom "ghost node" message over the script's Start event.
+> - **Autoplay**: If this is checked, the Script Component will run this script on BeginPlay.
+> - **Suppress** (instances only): If this is checked, the script will ignore all run requests. This is editor-only!
+> - **Allowed Contexts**: Control whether the script is normally editor-only, shipping-only, server-only, test-only, etc.
 
 &nbsp;
 
