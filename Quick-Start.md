@@ -16,8 +16,6 @@ Build any sort of trigger, button, or other feature that will activate something
 - Add a *Bango Script Component*.
 - Code the trigger's blueprint graph to call the *Bango Script Component's* `Run` function when an overlap begins.
 
-This is a very rudimentary trigger; your game will probably require more complex trigger logic, buttons, etc.
-
 &nbsp;
 
 <p align="center"><img width="896" height="800" alt="image" src="https://github.com/user-attachments/assets/206b8ac5-5d0f-4fd9-9361-ba5a91bfaa56" /></p>
@@ -25,6 +23,8 @@ This is a very rudimentary trigger; your game will probably require more complex
 <p align="center"><i>Simple sphere trigger blueprint</i></p>
 
 > [!NOTE]
+> This is a very rudimentary trigger; your game will probably require more complex triggers.
+> 
 > [Bango Triggers](https://github.com/HomerJohnston/BangoTriggers), a separate plugin with configurable level triggers, is in development (unusable at this time).
 
 > [!TIP]
@@ -39,7 +39,7 @@ This is a very rudimentary trigger; your game will probably require more complex
 
 ## Place Trigger in a Level
 
-Load up a map, and put your trigger into the level. Configure it (set the size of it, any other settings for your own trigger class, etc.). You should have something that looks like this:
+Load up a map, and put your trigger into the level. Configure it (size, any other settings). You should have something that looks like this:
 
 &nbsp;
 
