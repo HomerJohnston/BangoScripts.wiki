@@ -32,6 +32,8 @@ By default, Bango will destroy scripts that stop running (by watching for runnin
 - Turn on `Prevent Auto Destroy`
 - Manually run `Finish Script` to allow a script to be garbage collected
 
+The blueprint compiler will warn you if you turn on `Prevent Auto Destroy` and forget to place any Finish Destroy nodes.
+
 > [!CAUTION]
 > Because running scripts are not serialized, you should not rely on this for long-running things that might span across save points. You will not be able to save/load the execution state of a running Bango Script! Despite that, this feature might be useful for e.g. a room puzzle where there was a save game before entering the room, you must solve multiple things before being allowed to progress out of the room, and there will be another save point only after exiting the room.
 
