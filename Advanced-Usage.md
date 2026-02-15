@@ -54,10 +54,12 @@ You can customize the level viewport billboards of scripts. This is dynamically 
 
 ## Preloading Scripts
 
-PLACEHOLDER
+PLACEHOLDER (planned future feature)
 
 &nbsp;
 
 ## Project/Editor Settings
 
-PLACEHOLDER
+- Bango contains no Project Settings.
+- There is an Editor Settings category containing some basic QoL settings.
+- There is a custom viewport show flag: `Developer > Bango Scripts`. Disabling this will disable viewport features.
