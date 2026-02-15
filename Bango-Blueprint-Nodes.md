@@ -15,7 +15,7 @@ Bango includes several custom blueprint nodes. Find them in the "Bango | Scripti
 
 ### Finish Script
 
-Once this node runs, the running script instance will be marked as garbage and permitted to be deleted.
+- Once this node runs, the running script instance will be marked as garbage and permitted to be deleted.
 
 <p align="center"><img width="690" height="222" alt="image" src="https://github.com/user-attachments/assets/71b16600-0a40-41bb-9bfc-9acb2495a540" /></p>
 
@@ -23,7 +23,7 @@ Once this node runs, the running script instance will be marked as garbage and p
 
 ### Goto (start) & Goto (end)
 
-These are used together. It creates, in effect, an unordered *Sequence* node, with invisible connections. If you have more than one in your graph you can give them names.
+- These are used together. It creates, in effect, an unordered *Sequence* node, with invisible connections. If you have more than one in your graph you can give them names.
 
 <p align="center"><img width="697" height="388" alt="image" src="https://github.com/user-attachments/assets/7f3fec11-6f20-4867-a9cb-33a1a7fa3cff" /></p>
 
@@ -31,7 +31,7 @@ These are used together. It creates, in effect, an unordered *Sequence* node, wi
 
 ### Run Script
 
-Use this to run a content script asset. Any script variables which are set as `Expose On Spawn` will be editable on the node. Returns a script handle which can be used to abort execution of the script.
+- Use this to run a content script asset. Any script variables which are set as `Expose On Spawn` will be editable on the node. Returns a script handle which can be used to abort execution of the script.
 
 <p align="center"><img width="692" height="689" alt="image" src="https://github.com/user-attachments/assets/9092a57f-2a3f-4e68-9837-316bd8c3b6f7" /></p>
 
@@ -39,7 +39,7 @@ Use this to run a content script asset. Any script variables which are set as `E
 
 ### This
 
-Every script is ran by something! This gives access to the object that ran the script. This would often be a Bango Script Component, or `Self` where the script was run using a `Run Script` node.
+- Every script is ran by something! This gives access to the object that ran the script. This would often be a Bango Script Component, or `Self` where the script was run using a `Run Script` node.
 
 <p align="center"><img width="716" height="275" alt="image" src="https://github.com/user-attachments/assets/f7fcbe3b-1785-4550-8a20-0c10fe42f485" /></p>
 
@@ -47,7 +47,7 @@ Every script is ran by something! This gives access to the object that ran the s
 
 ### Wait
 
-This is an alternative to UE's built-in Delay node. It is intended to be more compact, and includes animation to make it easier to watch a running script progress.
+- This is an alternative to UE's built-in Delay node. It is intended to be more compact, and includes animation to make it easier to watch a running script progress.
 
 <p align="center"><img width="737" height="567" alt="image" src="https://github.com/user-attachments/assets/b57163df-8cee-4d6e-84eb-02abe24f664a" /></p>
 
