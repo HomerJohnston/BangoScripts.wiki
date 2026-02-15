@@ -7,11 +7,11 @@
 
 ***Bango Scripts* are just a slightly customized blueprint class**. Each *Level Script* is a new blueprint which gets stored in a hidden content folder, `__BangoScripts__`. From a design perspective, this makes it feel like scripts are "embedded" onto actors in a level.
 
-- **When you create a new level script, Bango automatically creates a new Bango Script Blueprint in the `__BangoScripts__` folder and assigns it to the script component where you created it.**
+- When you **create** a new level script, Bango automatically creates a new Bango Script Blueprint in the `__BangoScripts__` folder and assigns it to the script component where you created it.
 
-- **When you duplicate a script component, or an actor containing script components, or a level containing script components, Bango creates duplicates of any level scripts used by the objects.** Bango attempts to ensure that every level script instance is unique, and only used in one place.
+- When you **duplicate** a script component, or an actor containing script components, or a level containing script components, Bango creates duplicates of any level scripts used by the objects. Bango attempts to ensure that every level script instance is unique, and only used in one place.
 
-- **When you delete a script component, or an actor, or level, Bango will forcefully delete any level scripts it owned.** Bango has limited undo support for deleted level scripts. When level scripts are deleted, Bango tries to stash the deleted blueprints and store them for a little while in the background. When running undo-redo commands to recreate deleted actors & components, Bango will try to look for the previously-deleted script and restore it back to where it was. This system isn't guaranteed; as always, you should rely more on your team's version control systems.
+- When you **delete** a script component, or an actor, or level, Bango will forcefully delete any level scripts it owned. Bango has limited undo support for deleted level scripts. When level scripts are deleted, Bango tries to stash the deleted blueprints and store them for a little while in the background. When running undo-redo commands to recreate deleted actors & components, Bango will try to look for the previously-deleted script and restore it back to where it was. This system isn't guaranteed; as always, you should rely more on your team's version control systems.
 
 &nbsp;
 
