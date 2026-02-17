@@ -4,9 +4,12 @@ Bango includes several custom blueprint nodes. Find them in the "Bango | Scripti
 
 ### Find Actor
 
-This node is responsible for referencing other actors in a level. Bango will create this node automatically when you copy-paste one or more actors into the graph, or when you drag actors from the world outliner onto the graph.
+This node is responsible for referencing other actors in a level. Bango will create this node automatically when you copy-paste one or more actors into the graph, or when you drag actors from the world outliner onto the graph. 
 
 When placed manually in a graph, this node looks up an actor by a "Bango ID". Bango IDs are a component that can be added to actors to give them a typed name. *Bango IDs are not being actively used at this time and this system may be removed at some point if I do not find any utility in keeping it.*
+
+> [!WARNING]
+> If you are using World Partition, or otherwise referencing actors from other levels, you must assume full responsibility to ensure that those actors are loaded and exist when this script runs.
 
 <p align="center"><img width="713" height="342" alt="image" src="https://github.com/user-attachments/assets/e924d4d5-6cd4-4291-9647-a4d13b9c4605" /></p>
 
