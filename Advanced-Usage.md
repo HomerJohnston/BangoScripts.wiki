@@ -1,3 +1,9 @@
+## World Partition
+
+PLACEHOLDER - features for better interop with World Partition are in progress.
+
+&nbsp;
+
 ## Reusable Scripts (Content Folder Asset Scripts)
 
 You can create reusable scripts in the content folder as normal assets. These are editable in the exact same way as level scripts. You can place references to level actors in these scripts, but it would normally be discouraged. Normally, in a content script, references to actors should be passed in as variables.
