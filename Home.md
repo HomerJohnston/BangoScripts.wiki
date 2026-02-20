@@ -36,6 +36,7 @@ Bango includes several custom nodes. Have an idea for a new node that would impr
 ### [❖ Advanced Usage](https://github.com/HomerJohnston/BangoScripts/wiki/Advanced-Usage)
 
 Read this page for important info on other usage, such as:
+- World Partition
 - Subscribing to external events within a running script 
 - Accessing the object that is running the script
 - Passing variables into scripts
