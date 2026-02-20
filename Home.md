@@ -44,8 +44,6 @@ Read this page for important info on other usage, such as:
 - Preloading scripts
 - Project/editor settings
 
-&nbsp;
-
 ### [❖ Tips and Tricks](https://github.com/HomerJohnston/BangoScripts/wiki/Tips-and-Tricks-%7C-Usage-Patterns)
 
 Descriptions of a few odd scenarios, and how you could use Bango to solve them.
