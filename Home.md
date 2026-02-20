@@ -46,4 +46,10 @@ Read this page for important info on other usage, such as:
 
 &nbsp;
 
+### [❖ Tips and Tricks](https://github.com/HomerJohnston/BangoScripts/wiki/Tips-and-Tricks-%7C-Usage-Patterns)
+
+Descriptions of a few odd scenarios, and how you could use Bango to solve them.
+
+&nbsp;
+
 Happy scripting!
